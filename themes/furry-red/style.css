@@ -38,7 +38,6 @@
   --splash-tint-top: #83424646 !important;
   --splash-tint-bottom: #2b111180 !important;
   --splash-overlay: #1e1618a3 !important;
-  --modal-overlay: #1e1618cc !important;
 }
 
 [class*="titlebar" i], [class*="topbar" i], header {
@@ -58,4 +57,8 @@ div[class*="group/input"]:has(input[placeholder^="Search" i]) div,
 div[class*="group/input"]:has(input[placeholder^="Search" i]) input {
   background: transparent !important;
   background-color: transparent !important;
+}
+
+.modal-overlay.standard {
+    background: linear-gradient(#301d1d85 0%, #1a0e0ef2 100%);
 }

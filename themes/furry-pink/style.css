@@ -58,3 +58,7 @@ div[class*="group/input"]:has(input[placeholder^="Search" i]) input {
   background: transparent !important;
   background-color: transparent !important;
 }
+
+.modal-overlay.standard {
+    background: linear-gradient(#301d2885 0%, #1a0e15f2 100%);
+}
