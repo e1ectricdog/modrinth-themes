@@ -38,6 +38,7 @@
   --splash-tint-top: #83424646 !important;
   --splash-tint-bottom: #2b111180 !important;
   --splash-overlay: #1e1618a3 !important;
+  --modal-overlay: #1e1618cc !important;
 }
 
 [class*="titlebar" i], [class*="topbar" i], header {
