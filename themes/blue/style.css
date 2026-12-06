@@ -58,7 +58,8 @@
   background: linear-gradient(180deg, #1d4d7a, #153959) !important;
 }
 
-header.absolute {
+header.absolute,
+header.flex.select-none.flex-col {
   background: none !important;
 }
 

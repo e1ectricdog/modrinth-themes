@@ -22,8 +22,21 @@
   --color-contrast: var(--color-text-primary) !important;
   --color-red-500: #cd4542 !important;
   --color-red: var(--color-red-500) !important;
+  --color-green-50: #fff1f2 !important;
+  --color-green-100: #fee2e2 !important;
+  --color-green-200: #fecaca !important;
+  --color-green-300: #fca5a5 !important;
+  --color-green-400: #f87171 !important;
   --color-green-500: #cd4542 !important;
+  --color-green-600: #b91c1c !important;
+  --color-green-700: #991b1b !important;
+  --color-green-800: #7f1d1d !important;
+  --color-green-900: #67171a !important;
+  --color-green-950: #450a0a !important;
   --color-green: var(--color-green-500) !important;
+  --color-bg-green: #2e2124 !important;
+  --color-brand-green: #cd4542 !important;
+  --color-highlight-green: #cd45421a !important;
   --color-brand: var(--color-red) !important;
   --color-brand-highlight: #cd45421a !important;
   --color-brand-shadow: #cd4542b3 !important;
@@ -34,6 +47,7 @@
   --brand-gradient-strong-bg: linear-gradient(270deg, #110a0b 10%, #241416 100%) !important;
   --brand-gradient-button: linear-gradient(180deg, #d95c56 0%, #a9312e 100%) !important;
   --brand-gradient-border: #ff9b9b14 !important;
+  --brand-gradient-fade-out-color: linear-gradient(to bottom, #1e161800, #1e1618 80%) !important;
   --loading-bar-gradient: linear-gradient(to right, var(--color-brand) 0%, #ff8a7a 100%) !important;
   --splash-tint-top: #83424646 !important;
   --splash-tint-bottom: #2b111180 !important;
@@ -42,6 +56,11 @@
 
 [class*="titlebar" i], [class*="topbar" i], header {
   background: linear-gradient(180deg, #501a20, #3a1216) !important;
+}
+
+header.absolute,
+header.flex.select-none.flex-col {
+  background: none !important;
 }
 
 button[class*="shadow-[inset_0_0_0_1px_var(--color-brand)]"] {
@@ -57,6 +76,28 @@ div[class*="group/input"]:has(input[placeholder^="Search" i]) div,
 div[class*="group/input"]:has(input[placeholder^="Search" i]) input {
   background: transparent !important;
   background-color: transparent !important;
+}
+
+[class~="bg-bg-green"] {
+  background: var(--color-bg-green) !important;
+  background-color: var(--color-bg-green) !important;
+}
+
+[class~="text-brand-green"],
+[class~="text-green"],
+[class~="!text-green"] {
+  color: var(--color-brand-green) !important;
+}
+
+[class~="!bg-highlight-green"],
+[class~="bg-highlight-green"] {
+  background: var(--color-highlight-green) !important;
+  background-color: var(--color-highlight-green) !important;
+}
+
+[class~="feature-icon-gradient"] {
+  background: linear-gradient(180deg, var(--color-green-800) 0%, var(--color-green-950) 100%);
+  opacity: .5;
 }
 
 .modal-overlay.standard {
