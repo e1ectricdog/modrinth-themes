@@ -1,0 +1,64 @@
+:root, :root[data-theme=dark], .dark-mode, .dark {
+  --surface-1: #101722 !important;
+  --surface-1-5: #15202f !important;
+  --surface-2: #162235 !important;
+  --surface-2-5: #1c2a40 !important;
+  --surface-3: #22324a !important;
+  --surface-4: #2a3e5d !important;
+  --surface-5: #365474 !important;
+  --color-bg: var(--surface-1) !important;
+  --color-raised-bg: var(--surface-3) !important;
+  --color-super-raised-bg: var(--surface-4) !important;
+  --color-button-bg: var(--surface-4) !important;
+  --color-button-border: #ffffff1f !important;
+  --color-scrollbar: var(--surface-5) !important;
+  --color-divider: var(--color-button-bg) !important;
+  --color-divider-dark: #557a9f !important;
+  --color-text-primary: #edf6ff !important;
+  --color-text-default: #bfd1e5 !important;
+  --color-text-tertiary: #91aac3 !important;
+  --color-base: var(--color-text-default) !important;
+  --color-secondary: var(--color-text-tertiary) !important;
+  --color-contrast: var(--color-text-primary) !important;
+  --color-red-500: #4f8cff !important;
+  --color-red: var(--color-red-500) !important;
+  --color-green-500: #4f8cff !important;
+  --color-green: var(--color-green-500) !important;
+  --color-brand: var(--color-red) !important;
+  --color-brand-highlight: #4f8cff1a !important;
+  --color-brand-shadow: #4f8cffb3 !important;
+  --color-accent-contrast: #fff !important;
+  --color-button-bg-selected: var(--color-brand-highlight) !important;
+  --color-button-text-selected: var(--color-brand) !important;
+  --brand-gradient-bg: linear-gradient(0deg, #07142633 0%, #174b871a 100%) !important;
+  --brand-gradient-strong-bg: linear-gradient(270deg, #09111d 10%, #14243a 100%) !important;
+  --brand-gradient-button: linear-gradient(180deg, #70a3ff 0%, #326fd6 100%) !important;
+  --brand-gradient-border: #9bc8ff14 !important;
+  --loading-bar-gradient: linear-gradient(to right, var(--color-brand) 0%, #76d6ff 100%) !important;
+  --splash-tint-top: #426f9946 !important;
+  --splash-tint-bottom: #11263a80 !important;
+  --splash-overlay: #101722a3 !important;
+}
+
+[class*="titlebar" i], [class*="topbar" i], header {
+  background: linear-gradient(180deg, #1d4d7a, #153959) !important;
+}
+
+button[class*="shadow-[inset_0_0_0_1px_var(--color-brand)]"] {
+  box-shadow: inset 0 0 0 1px var(--color-brand), inset 0 0 10px 2px var(--color-brand-shadow), inset 0 0 20px 4px #4f8cff1a !important;
+}
+
+div[class*="group/input"]:has(input[placeholder^="Search" i]) {
+  background: var(--surface-2) !important;
+  background-color: var(--surface-2) !important;
+}
+
+div[class*="group/input"]:has(input[placeholder^="Search" i]) div,
+div[class*="group/input"]:has(input[placeholder^="Search" i]) input {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+.modal-overlay.standard {
+    background: linear-gradient(#1d304385 0%, #0e172af2 100%) !important;
+}
