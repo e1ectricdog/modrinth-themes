@@ -22,7 +22,17 @@
   --color-contrast: var(--color-text-primary) !important;
   --color-red-500: #4f8cff !important;
   --color-red: var(--color-red-500) !important;
+  --color-green-50: #eff6ff !important;
+  --color-green-100: #dbeafe !important;
+  --color-green-200: #bfdbfe !important;
+  --color-green-300: #93c5fd !important;
+  --color-green-400: #60a5fa !important;
   --color-green-500: #4f8cff !important;
+  --color-green-600: #3b82f6 !important;
+  --color-green-700: #2563eb !important;
+  --color-green-800: #1d4ed8 !important;
+  --color-green-900: #1e40af !important;
+  --color-green-950: #172554 !important;
   --color-green: var(--color-green-500) !important;
   --color-bg-green: #22324a !important;
   --color-brand-green: #4f8cff !important;
@@ -37,6 +47,7 @@
   --brand-gradient-strong-bg: linear-gradient(270deg, #09111d 10%, #14243a 100%) !important;
   --brand-gradient-button: linear-gradient(180deg, #70a3ff 0%, #326fd6 100%) !important;
   --brand-gradient-border: #9bc8ff14 !important;
+  --brand-gradient-fade-out-color: linear-gradient(to bottom, #181e1f00, #101722 80%) !important;
   --loading-bar-gradient: linear-gradient(to right, var(--color-brand) 0%, #76d6ff 100%) !important;
   --splash-tint-top: #426f9946 !important;
   --splash-tint-bottom: #11263a80 !important;
@@ -45,6 +56,10 @@
 
 [class*="titlebar" i], [class*="topbar" i], header {
   background: linear-gradient(180deg, #1d4d7a, #153959) !important;
+}
+
+header.absolute {
+  background: none !important;
 }
 
 button[class*="shadow-[inset_0_0_0_1px_var(--color-brand)]"] {
@@ -77,6 +92,11 @@ div[class*="group/input"]:has(input[placeholder^="Search" i]) input {
 [class~="bg-highlight-green"] {
   background: var(--color-highlight-green) !important;
   background-color: var(--color-highlight-green) !important;
+}
+
+[class~="feature-icon-gradient"] {
+  background: linear-gradient(180deg, var(--color-green-800) 0%, var(--color-green-950) 100%);
+  opacity: .5;
 }
 
 .modal-overlay.standard {
