@@ -24,6 +24,9 @@
   --color-red: var(--color-red-500) !important;
   --color-green-500: #4f8cff !important;
   --color-green: var(--color-green-500) !important;
+  --color-bg-green: #22324a !important;
+  --color-brand-green: #4f8cff !important;
+  --color-highlight-green: #4f8cff1a !important;
   --color-brand: var(--color-red) !important;
   --color-brand-highlight: #4f8cff1a !important;
   --color-brand-shadow: #4f8cffb3 !important;
@@ -57,6 +60,23 @@ div[class*="group/input"]:has(input[placeholder^="Search" i]) div,
 div[class*="group/input"]:has(input[placeholder^="Search" i]) input {
   background: transparent !important;
   background-color: transparent !important;
+}
+
+[class~="bg-bg-green"] {
+  background: var(--color-bg-green) !important;
+  background-color: var(--color-bg-green) !important;
+}
+
+[class~="text-brand-green"],
+[class~="text-green"],
+[class~="!text-green"] {
+  color: var(--color-brand-green) !important;
+}
+
+[class~="!bg-highlight-green"],
+[class~="bg-highlight-green"] {
+  background: var(--color-highlight-green) !important;
+  background-color: var(--color-highlight-green) !important;
 }
 
 .modal-overlay.standard {
